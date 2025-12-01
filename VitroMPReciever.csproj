@@ -14,10 +14,4 @@
     </Reference>
   </ItemGroup>
 
-  <ItemGroup>
-    <Reference Include="Vitro.Server.Cfg">
-      <HintPath>..\Vitro.Server.Cfg.dll</HintPath>
-    </Reference>
-  </ItemGroup>
-
 </Project>
