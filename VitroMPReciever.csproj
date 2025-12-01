@@ -1,0 +1,23 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <AssemblyName>Vitro.Server.External</AssemblyName>
+    <RootNamespace>Vitro.Server.External</RootNamespace>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="Vitro.Server.Core">
+      <HintPath>..\Vitro.Server.Core.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="Vitro.Server.Cfg">
+      <HintPath>..\Vitro.Server.Cfg.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>
